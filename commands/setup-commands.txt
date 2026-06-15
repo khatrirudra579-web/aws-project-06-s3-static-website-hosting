@@ -1,0 +1,13 @@
+# Project 06 - S3 Static Website Hosting
+
+# Website file created
+
+index.html
+
+# S3 Configuration Tasks
+1. Create S3 Bucket
+2. Disable Block Public Access
+3. Upload index.html
+4. Enable Static Website Hosting
+5. Configure Bucket Policy
+6. Access Website Endpoint
